@@ -1,0 +1,43 @@
+.servicesList {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.servicesItem {
+  display: flex;
+  background-color: rgb(255, 255, 255, 10%);
+  border-radius: 8px;
+  color: #fff;
+}
+
+.servicesImg {
+  width: 50%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.servicesContent {
+  width: 50%;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+}
+
+.servicesItemTitle {
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+.servicesTitle {
+  font-weight: 400;
+  font-size: 28px;
+  line-height: 27.5px;
+  margin-bottom: 30px;
+}
+
+.servicesDescr {
+  font-size: 14px;
+  color: #cfcfcf;
+}

@@ -1,0 +1,41 @@
+.header {
+  padding: 0 0;
+  background-color: #000;
+}
+
+.headerContainer {
+  align-items: center;
+  padding-top: 20px;
+  padding-bottom: 20px;
+}
+
+.headerItem {
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 100%;
+  color: #a1a1aa;
+  white-space: nowrap; /* запрещает перенос */
+  word-break: normal; /* слова целые */
+}
+
+.headerItem {
+  margin-right: 60px;
+}
+
+.logoHeader {
+  font-weight: 700;
+  font-size: 32px;
+  line-height: 100%;
+  margin-right: 400px;
+  color: #fff;
+}
+
+.rightHeaderItem:not(:last-child) {
+  padding-bottom: 10px;
+}
+.rightHeaderItem {
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 100%;
+  color: #a1a1aa;
+}

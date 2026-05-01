@@ -1,0 +1,64 @@
+/* global */
+@import url(/css/global/container.css);
+@import url(/css/global/normolixe.css);
+@import url(/css/global/reebot.css);
+
+/* blocks */
+@import url(/css/blocks/header.css);
+@import url(/css/blocks/hero.css);
+@import url(/css/blocks/aboutU.css);
+@import url(/css/blocks/services.css);
+@import url(/css/blocks/price.css);
+@import url(/css/blocks/geo.css);
+
+body {
+  min-width: 320px;
+  font-family: "Roboto", sans-serif;
+  font-weight: 400;
+  background-color: #0e150f;
+}
+
+:root {
+  --gap: 30px;
+}
+
+.listReset {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.sectionOffset {
+  padding-top: 80px;
+  padding-bottom: 80px;
+}
+
+.btnReset {
+  padding: 0;
+  background-color: transparent;
+  border: 0;
+  cursor: pointer;
+}
+
+.flex {
+  display: flex;
+}
+
+.btn {
+  position: relative;
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 100%;
+  border-radius: 20px;
+  background-color: #2ecc71;
+  padding: 24px 76px;
+  color: #005027;
+}
+
+.titleName {
+  font-weight: 600;
+  font-size: 48px;
+  line-height: 100%;
+  margin-bottom: 40px;
+  color: #ffffff;
+}

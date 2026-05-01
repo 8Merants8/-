@@ -1,0 +1,53 @@
+.price {
+  background: #09100a;
+  color: #fff;
+}
+
+.titleName {
+  text-align: center;
+  font-size: 32px;
+  margin-bottom: 30px;
+}
+
+.tablFull {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.tablPrice {
+  width: 100%;
+  border-collapse: collapse;
+  background: #2a2a2a;
+}
+
+.tablHead {
+  border-bottom: 2px solid #555;
+}
+
+.tablHead th {
+  color: #54e98a;
+  font-weight: 600;
+  padding: 15px;
+  text-align: center;
+}
+
+.tablHead th:first-child {
+  text-align: left;
+}
+
+.tablContent td {
+  padding: 18px 15px;
+  border-bottom: 1px solid #444;
+  text-align: center;
+}
+
+.tablContent td:first-child {
+  text-align: left;
+  color: #ddd;
+}
+
+/* hover эффект */
+.tablContent:hover {
+  background: rgba(255, 255, 255, 0.03);
+}

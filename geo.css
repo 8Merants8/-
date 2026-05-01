@@ -1,0 +1,39 @@
+.kartaLeft {
+  width: 1200px;
+  height: 450px;
+  margin: 40px 20%;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+}
+
+.kartaRight {
+  margin-left: 5%;
+  margin-top: 20px;
+  margin-right: 400px;
+}
+
+.kartaInfo {
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 100%;
+  color: #71717a;
+}
+
+.kartaName {
+  font-weight: 700;
+  font-size: 32px;
+  line-height: 100%;
+  padding-top: 20px;
+  padding-bottom: 50px;
+  color: #fff;
+}
+
+.kartaTel {
+  display: block;
+  font-weight: 500;
+  font-size: 18px;
+  line-height: 100%;
+  color: rgba(255, 255, 255, 0.85);
+  padding-bottom: 20px;
+}

@@ -1,0 +1,37 @@
+.aboutUsList {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 20px;
+}
+
+.aboutUsItem {
+  width: 224px;
+  height: 280px;
+  background-color: rgb(255, 255, 255, 3%);
+  border-radius: 8px;
+  color: #fff;
+}
+
+.aboutUsSvg {
+  margin-left: 32px;
+  margin-top: 32px;
+  flex-shrink: 0;
+}
+
+.aboutUsContent {
+  margin: 23px 32px 32px 32px;
+}
+
+.aboutUsTitle {
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 27.5px;
+}
+
+.aboutUsDescr {
+  margin-top: 8px;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 20px;
+  color: #71717a;
+}
